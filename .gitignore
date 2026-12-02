@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (tools/subset_fonts.py)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local notes and scratch files
+*.log
+.env
