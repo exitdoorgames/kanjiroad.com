@@ -10,6 +10,10 @@ with no build step, ready to host on GitHub Pages.
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
 - `assets/`: the stylesheet, images and fonts
 - `tools/subset_fonts.py`: cuts Shippori Mincho down to the Japanese characters the pages use
+- `assets/js/analytics.js`: PostHog's cookieless analytics (EU), on every page: page views and App Store button taps.
+  kanjiroad.com sends to the production project, anywhere else (such as a localhost preview) to the development one.
+  In both projects, turn on **Settings › Project › Web analytics › Enable cookieless tracking**, or the events are
+  dropped.
 
 ## Before it goes live
 
