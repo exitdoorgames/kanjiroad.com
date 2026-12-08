@@ -5,6 +5,8 @@ with no build step, ready to host on GitHub Pages.
 
 - `index.html`: the home page
 - `support/`, `privacy/`, `credits/`: the support page and privacy policy that App Store Connect asks for, and the credits
+  for what the app's screenshots show (the map, stroke order and kanji meanings), which their licenses ask for. Keep
+  them to that: the app's own credits are in the app.
 - `404.html`: the page GitHub Pages shows for an address that doesn't exist
 - `CNAME`: the custom domain, `kanjiroad.com`
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
@@ -17,15 +19,11 @@ with no build step, ready to host on GitHub Pages.
 
 ## Before it goes live
 
-Two things are placeholders:
-
-1. **The App Store link.** Once the app's page is live, replace `APP_ID` with its numeric App Store ID (from App
-   Store Connect › App Information › Apple ID) everywhere it appears: `grep -rn APP_ID .`. That's the two buttons on
-   the home page and the `apple-itunes-app` tag, which shows Safari's banner for the app on iPhone and iPad.
-   The buttons are plain black buttons. Apple asks for its official badge, which you can download from
-   [Apple's marketing tools](https://tools.applemarketingtools.com) and put in place of the button text.
-2. **The support email**, `support@kanjiroad.com`, on the support and privacy pages. Set the address up (most
-   registrars can forward mail for a domain you've registered with them), or replace it: `grep -rn support@ .`.
+The App Store link is a placeholder. Once the app's page is live, replace `APP_ID` with its numeric App Store ID
+(from App Store Connect › App Information › Apple ID) everywhere it appears: `grep -rn APP_ID .`. That's the two
+buttons on the home page and the `apple-itunes-app` tag, which shows Safari's banner for the app on iPhone and iPad.
+The buttons are plain black buttons. Apple asks for its official badge, which you can download from
+[Apple's marketing tools](https://tools.applemarketingtools.com) and put in place of the button text.
 
 ## Preview
 
@@ -75,7 +73,8 @@ Then, in App Store Connect, use `https://kanjiroad.com/support/` as the Support 
 ## Fonts
 
 Japanese is set in Shippori Mincho (SIL Open Font License 1.1, `assets/fonts/OFL.txt`), cut down to the characters
-the pages use, so it's about 13 KB a weight. After adding Japanese to a page, run (with fontTools installed):
+the pages use, so it's about 10 KB a weight. After adding Japanese to a page, run (with fontTools installed),
+giving it the folder with the full fonts, `ShipporiMincho-Regular.ttf` and `ShipporiMincho-Bold.ttf`:
 ```
 python3 -I tools/subset_fonts.py <folder with the fonts>
 ```

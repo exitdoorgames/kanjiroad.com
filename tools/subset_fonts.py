@@ -1,9 +1,9 @@
 """Cuts Shippori Mincho down to the Japanese characters this site's pages use, as WOFF files.
 
-Run it again after adding Japanese to a page. It needs fontTools (`pip install fonttools`) and the full fonts,
-which the app's repo keeps in Wakanji/Resources/Fonts (or pass the folder they're in):
+Run it again after adding Japanese to a page. It needs fontTools (`pip install fonttools`) and the folder with the
+full fonts, ShipporiMincho-Regular.ttf and ShipporiMincho-Bold.ttf:
 
-    python3 -I tools/subset_fonts.py [fonts folder]
+    python3 -I tools/subset_fonts.py <fonts folder>
 """
 import pathlib
 import re
@@ -12,7 +12,9 @@ import sys
 from fontTools import subset
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
-SOURCE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else SITE.parent / "wakanji/Wakanji/Resources/Fonts")
+if len(sys.argv) != 2:
+    sys.exit("usage: python3 -I tools/subset_fonts.py <folder with the full Shippori Mincho fonts>")
+SOURCE = pathlib.Path(sys.argv[1])
 OUT = SITE / "assets/fonts"
 
 # Kana, kanji and Japanese punctuation, from every page.
