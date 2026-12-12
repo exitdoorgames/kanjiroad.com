@@ -135,12 +135,6 @@ p { margin: 0 0 1.1rem; }
 .prints .postcard figcaption { font-size: 0.85rem; margin-top: 0.6rem; }
 .prints .postcard figcaption .ja { font-size: 1rem; }
 
-/* Price */
-
-.price { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; max-width: 54rem; }
-.price > div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1.5rem 1.6rem 0.5rem; }
-.price h3 { margin-top: 0; }
-
 .closing { text-align: center; }
 .closing .prose { margin: 0 auto 1.75rem; }
 
@@ -168,7 +162,6 @@ p { margin: 0 0 1.1rem; }
   .hero .wrap, .feature { grid-template-columns: 1fr; gap: 2.25rem; }
   .feature.flip > :first-child { order: 0; }
   .prints { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1rem; }
-  .price { grid-template-columns: 1fr; }
   .screen { max-width: 20rem; margin: 0 auto; border-radius: 28px; }
   .screen.landscape { max-width: none; border-radius: 14px; }
 }
