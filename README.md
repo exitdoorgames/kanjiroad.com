@@ -11,18 +11,17 @@ with no build step, ready to host on GitHub Pages.
 - `CNAME`: the custom domain, `kanjiroad.com`
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
 - `assets/`: the stylesheet, images and fonts
-- `tools/subset_fonts.py`: cuts Shippori Mincho down to the Japanese characters the pages use
+- `tools/subset_fonts.py`: cuts Klee One, the app's Japanese font, down to the Japanese characters the pages use
 - `assets/js/analytics.js`: PostHog's cookieless analytics (EU), on every page: page views and App Store button taps.
   kanjiroad.com sends to the production project, anywhere else (such as a localhost preview) to the development one.
   In both projects, turn on **Settings › Project › Web analytics › Enable cookieless tracking**, or the events are
   dropped.
 
-## Before it goes live
+## App Store links
 
-The App Store link is a placeholder. Once the app's page is live, replace `APP_ID` with its numeric App Store ID
-(from App Store Connect › App Information › Apple ID) everywhere it appears: `grep -rn APP_ID .`. That's the two
-buttons on the home page and the `apple-itunes-app` tag, which shows Safari's banner for the app on iPhone and iPad.
-The buttons are plain black buttons. Apple asks for its official badge, which you can download from
+The app's App Store ID is `6838562756` (App Store Connect › App Information › Apple ID). It's in the two buttons on
+the home page and the `apple-itunes-app` tag, which shows Safari's banner for the app on iPhone and iPad. Until the
+app is out, its App Store page doesn't load and the banner doesn't show. The buttons are plain black buttons. Apple asks for its official badge, which you can download from
 [Apple's marketing tools](https://tools.applemarketingtools.com) and put in place of the button text.
 
 ## Preview
@@ -72,9 +71,9 @@ Then, in App Store Connect, use `https://kanjiroad.com/support/` as the Support 
 
 ## Fonts
 
-Japanese is set in Shippori Mincho (SIL Open Font License 1.1, `assets/fonts/OFL.txt`), cut down to the characters
-the pages use, so it's about 10 KB a weight. After adding Japanese to a page, run (with fontTools installed),
-giving it the folder with the full fonts, `ShipporiMincho-Regular.ttf` and `ShipporiMincho-Bold.ttf`:
+Japanese is set in Klee One, as in the app (SIL Open Font License 1.1, `assets/fonts/OFL.txt`), cut down to the
+characters the pages use, so it's about 15 KB a weight. After adding Japanese to a page, run (with fontTools installed),
+giving it the folder with the full fonts, `KleeOne-Regular.ttf` and `KleeOne-SemiBold.ttf` (in the app's `Wakanji/Resources/Fonts`):
 ```
 python3 -I tools/subset_fonts.py <folder with the fonts>
 ```

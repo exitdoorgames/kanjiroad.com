@@ -1,15 +1,15 @@
 /* Kanji Road: the colours of the app, its paper, sumi ink, the red pen and the indigo of the road. */
 
 @font-face {
-  font-family: "Shippori Mincho";
-  src: url("../fonts/ShipporiMincho-Regular-subset.woff") format("woff");
+  font-family: "Klee One";
+  src: url("../fonts/KleeOne-Regular-subset.woff") format("woff");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
-  font-family: "Shippori Mincho";
-  src: url("../fonts/ShipporiMincho-Bold-subset.woff") format("woff");
-  font-weight: 700;
+  font-family: "Klee One";
+  src: url("../fonts/KleeOne-SemiBold-subset.woff") format("woff");
+  font-weight: 600 700;
   font-display: swap;
 }
 
@@ -24,7 +24,7 @@
   --red: #d9553d;
   --indigo: #22407a;
   --serif: ui-serif, "New York", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --mincho: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --japanese: "Klee One", "Hiragino Mincho ProN", "Yu Mincho", serif;
   --measure: 36rem;
 }
 
@@ -49,11 +49,11 @@ a:hover { color: var(--red); }
 
 :focus-visible { outline: 2px solid var(--indigo); outline-offset: 3px; border-radius: 4px; }
 
-.ja { font-family: var(--mincho); }
+.ja { font-family: var(--japanese); }
 
 /* Japanese beside an English heading, the way the app sets 俳句 beside Haiku. */
 .gloss {
-  font-family: var(--mincho);
+  font-family: var(--japanese);
   font-weight: 400;
   color: var(--faint);
   font-size: 0.8em;
